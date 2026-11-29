@@ -64,7 +64,7 @@ check('страница панели отдаётся, скрипт цел и б
   const response = await call('/')
   assert.equal(response.status, 200)
   const html = await response.text()
-  assert.match(html, /Congix Docs · админка/)
+  assert.match(html, /congix-convert · админка/)
   assert.match(response.headers.get('content-type'), /text\/html/)
   const scripts = [...html.matchAll(/<script>([\s\S]*?)<\/script>/g)].map((match) => match[1])
   assert.equal(scripts.length, 1, 'ожидается один встроенный скрипт')

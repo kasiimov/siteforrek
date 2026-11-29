@@ -1810,10 +1810,10 @@ export function PdfRedactor() {
       />
 
       <header className="ed-top">
-        <Link className="ed-brand" to={ROUTES.tools} aria-label="Congix Docs — к инструментам">
+        <Link className="ed-brand" to={ROUTES.tools} aria-label="congix-convert — к инструментам">
           <span className="ed-brand-mark">C</span>
           <span className="ed-brand-name">
-            Congix Docs <small>Редактор</small>
+            congix-convert <small>Редактор</small>
           </span>
         </Link>
 
