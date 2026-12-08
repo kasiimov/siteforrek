@@ -18,7 +18,7 @@ type PageMeta = {
  */
 const PAGES: Record<string, PageMeta> = {
   [ROUTES.home]: {
-    title: 'Конвертировать PDF в Word онлайн бесплатно — congix-convert',
+    title: 'Конвертировать PDF в Word онлайн бесплатно — Congix Docs',
     description:
       'Конвертируйте PDF в Word, сжимайте PDF без потери качества, объединяйте и разделяйте PDF файлы, переводите JPG в PDF и PDF в JPG. Бесплатно, без регистрации — файлы остаются в браузере.',
     keywords:
@@ -26,7 +26,7 @@ const PAGES: Record<string, PageMeta> = {
     lang: 'ru',
   },
   [ROUTES.tools]: {
-    title: 'Инструменты PDF: Word, JPG, сжатие и страницы — congix-convert',
+    title: 'Инструменты PDF: Word, JPG, сжатие и страницы — Congix Docs',
     description:
       'Все инструменты для PDF в одном окне: PDF в Word, PDF в JPG, JPG в PDF, сжать PDF, объединить, разделить, повернуть и переставить страницы. Бесплатно и без загрузки файлов на сервер.',
     keywords:
@@ -34,7 +34,7 @@ const PAGES: Record<string, PageMeta> = {
     lang: 'ru',
   },
   [ROUTES.services]: {
-    title: 'Что умеет congix-convert — конвертация и редактор PDF онлайн',
+    title: 'Что умеет Congix Docs — конвертация и редактор PDF онлайн',
     description:
       'Редактор PDF, конвертация PDF в Word и изображения, сжатие, объединение и разделение файлов. Всё работает в браузере: документы не загружаются на сервер.',
     keywords: 'редактор PDF онлайн, конвертер PDF, работа с PDF в браузере',
@@ -48,21 +48,21 @@ const PAGES: Record<string, PageMeta> = {
     lang: 'ru',
   },
   '/about': {
-    title: 'О сервисе — congix-convert',
+    title: 'О сервисе — Congix Docs',
     description:
-      'congix-convert — бесплатные инструменты для PDF в браузере: конвертация, редактирование, страницы и утилиты. Файлы не загружаются на сервер.',
-    keywords: 'congix-convert о сервисе, PDF инструменты бесплатно, конвертер PDF онлайн, редактор PDF, обработка файлов в браузере',
+      'Congix Docs — бесплатные инструменты для PDF в браузере: конвертация, редактирование, страницы и утилиты. Файлы не загружаются на сервер.',
+    keywords: 'Congix Docs о сервисе, PDF инструменты бесплатно, конвертер PDF онлайн, редактор PDF, обработка файлов в браузере',
     lang: 'ru',
   },
   '/contacts': {
-    title: 'Контакты — congix-convert',
+    title: 'Контакты — Congix Docs',
     description:
-      'Связь с разработчиками congix-convert: рабочая почта и вопросы по сервису, инструментам и обработке файлов.',
-    keywords: 'congix-convert контакты, связь с разработчиком, вопросы по PDF инструментам, email разработчика',
+      'Связь с разработчиками Congix Docs: рабочая почта и вопросы по сервису, инструментам и обработке файлов.',
+    keywords: 'Congix Docs контакты, связь с разработчиком, вопросы по PDF инструментам, email разработчика',
     lang: 'ru',
   },
   [ROUTES.uz]: {
-    title: "PDF ni Word ga o'tkazish va PDF bilan ishlash onlayn — congix-convert",
+    title: "PDF ni Word ga o'tkazish va PDF bilan ishlash onlayn — Congix Docs",
     description:
       "PDF ni Word ga o'tkazish, Word ni PDF qilish, PDF hajmini kichraytirish, PDF fayllarni birlashtirish va bo'lish, rasmni PDF qilish, PDF ni rasmga aylantirish — bepul, onlayn, telefon orqali. Fayllar brauzerda qoladi.",
     keywords:
@@ -70,7 +70,7 @@ const PAGES: Record<string, PageMeta> = {
     lang: 'uz',
   },
   [ROUTES.en]: {
-    title: 'Convert PDF to Word online free — congix-convert',
+    title: 'Convert PDF to Word online free — Congix Docs',
     description:
       'Convert PDF to Word, compress PDF file size online, merge and split PDF files, convert JPG to PDF and PDF to JPG. Free, no sign-up, files stay in your browser.',
     keywords:
@@ -91,23 +91,23 @@ function setMeta(attribute: 'name' | 'property', key: string, content: string) {
 
 const PRIVACY_META: Record<SeoLang, PageMeta> = {
   ru: {
-    title: 'Политика конфиденциальности — congix-convert',
+    title: 'Политика конфиденциальности — Congix Docs',
     description:
-      'Как congix-convert обращается с файлами и данными: документы не загружаются на сервер, статистика анонимная, рекламных блоков нет.',
-    keywords: 'политика конфиденциальности congix-convert, обработка файлов, cookie, аналитика',
+      'Как Congix Docs обращается с файлами и данными: документы не загружаются на сервер, статистика анонимная, рекламных блоков нет.',
+    keywords: 'политика конфиденциальности Congix Docs, обработка файлов, cookie, аналитика',
     lang: 'ru',
   },
   uz: {
-    title: 'Maxfiylik siyosati — congix-convert',
+    title: 'Maxfiylik siyosati — Congix Docs',
     description:
-      "congix-convert fayllar va ma'lumotlar bilan qanday ishlaydi: hujjatlar serverga yuklanmaydi, statistika anonim, reklama bloklari yo'q.",
+      "Congix Docs fayllar va ma'lumotlar bilan qanday ishlaydi: hujjatlar serverga yuklanmaydi, statistika anonim, reklama bloklari yo'q.",
     keywords: 'maxfiylik siyosati, PDF fayllar, cookie, statistika',
     lang: 'uz',
   },
   en: {
-    title: 'Privacy policy — congix-convert',
+    title: 'Privacy policy — Congix Docs',
     description:
-      'How congix-convert handles files and data: documents are never uploaded, statistics are anonymous and there are no ad blocks.',
+      'How Congix Docs handles files and data: documents are never uploaded, statistics are anonymous and there are no ad blocks.',
     keywords: 'privacy policy, PDF files, cookies, analytics',
     lang: 'en',
   },
@@ -115,23 +115,23 @@ const PRIVACY_META: Record<SeoLang, PageMeta> = {
 
 const TERMS_META: Record<SeoLang, PageMeta> = {
   ru: {
-    title: 'Условия использования — congix-convert',
+    title: 'Условия использования — Congix Docs',
     description:
-      'Условия использования congix-convert: бесплатные инструменты для PDF, обработка файлов в браузере, допустимое использование, реклама и контакты.',
-    keywords: 'условия использования congix-convert, правила сервиса, PDF онлайн',
+      'Условия использования Congix Docs: бесплатные инструменты для PDF, обработка файлов в браузере, допустимое использование, реклама и контакты.',
+    keywords: 'условия использования Congix Docs, правила сервиса, PDF онлайн',
     lang: 'ru',
   },
   uz: {
-    title: 'Foydalanish shartlari — congix-convert',
+    title: 'Foydalanish shartlari — Congix Docs',
     description:
-      "congix-convert foydalanish shartlari: bepul PDF vositalar, fayllar brauzerda qayta ishlanadi, ruxsat etilgan foydalanish, reklama va bog'lanish.",
+      "Congix Docs foydalanish shartlari: bepul PDF vositalar, fayllar brauzerda qayta ishlanadi, ruxsat etilgan foydalanish, reklama va bog'lanish.",
     keywords: "foydalanish shartlari, PDF onlayn, xizmat qoidalari",
     lang: 'uz',
   },
   en: {
-    title: 'Terms of use — congix-convert',
+    title: 'Terms of use — Congix Docs',
     description:
-      'congix-convert terms of use: free PDF tools with in-browser processing, acceptable use, advertising and contact details.',
+      'Congix Docs terms of use: free PDF tools with in-browser processing, acceptable use, advertising and contact details.',
     keywords: 'terms of use, PDF online, service rules',
     lang: 'en',
   },

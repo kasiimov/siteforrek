@@ -15,12 +15,12 @@ const CONTENT: Record<SeoLang, TermsCopy> = {
     title: 'Условия использования',
     updated: 'Обновлено 26 ноября 2026 года',
     intro:
-      'congix-convert — бесплатный веб-сервис для работы с PDF прямо в браузере. Ниже — простые правила, по которым он работает. Пользуясь сайтом, вы с ними соглашаетесь.',
+      'Congix Docs — бесплатный веб-сервис для работы с PDF прямо в браузере. Ниже — простые правила, по которым он работает. Пользуясь сайтом, вы с ними соглашаетесь.',
     sections: [
       {
         title: '1. Что делает сервис',
         text: [
-          'congix-convert конвертирует PDF в Word, сжимает, объединяет, разделяет и поворачивает файлы, переводит JPG в PDF и обратно, а также открывает встроенный редактор PDF. Все инструменты бесплатны, регистрация и оплата не требуются.',
+          'Congix Docs конвертирует PDF в Word, сжимает, объединяет, разделяет и поворачивает файлы, переводит JPG в PDF и обратно, а также открывает встроенный редактор PDF. Все инструменты бесплатны, регистрация и оплата не требуются.',
           'Сайт не обещает гарантированный результат: сложные вёрстки, сканы низкого качества и защищённые паролем файлы могут обработаться неточно. Перед важными документами сохраняйте оригинал и проверяйте готовый файл.',
         ],
       },
@@ -71,12 +71,12 @@ const CONTENT: Record<SeoLang, TermsCopy> = {
     title: "Foydalanish shartlari",
     updated: '2026-yil 26-noyabrda yangilandi',
     intro:
-      "congix-convert — PDF bilan brauzerda ishlash uchun bepul veb-xizmat. Quyida u qanday qoidalar asosida ishlashi oddiy tilda yozilgan. Saytdan foydalanib, siz ularga rozilik bildirasiz.",
+      "Congix Docs — PDF bilan brauzerda ishlash uchun bepul veb-xizmat. Quyida u qanday qoidalar asosida ishlashi oddiy tilda yozilgan. Saytdan foydalanib, siz ularga rozilik bildirasiz.",
     sections: [
       {
         title: '1. Xizmat nima qiladi',
         text: [
-          "congix-convert PDF ni Word ga o'giradi, fayllarni siqadi, birlashtiradi, bo'ladi va aylantiradi, JPG ni PDF ga va teskarisiga o'giradi, shuningdek ichki PDF muharririni ochadi. Barcha vositalar bepul, ro'yxatdan o'tish va to'lov talab qilinmaydi.",
+          "Congix Docs PDF ni Word ga o'giradi, fayllarni siqadi, birlashtiradi, bo'ladi va aylantiradi, JPG ni PDF ga va teskarisiga o'giradi, shuningdek ichki PDF muharririni ochadi. Barcha vositalar bepul, ro'yxatdan o'tish va to'lov talab qilinmaydi.",
           "Sayt kafolatlangan natija va'da qilmaydi: murakkab sahifa tuzilishi, sifatsiz skanlar va parol bilan himoyalangan fayllar noto'g'ri qayta ishlanishi mumkin. Muhim hujjatlardan oldin asl nusxani saqlang va tayyor faylni tekshiring.",
         ],
       },
@@ -127,12 +127,12 @@ const CONTENT: Record<SeoLang, TermsCopy> = {
     title: 'Terms of use',
     updated: 'Updated on 26 November 2026',
     intro:
-      'congix-convert is a free web service for working with PDF files directly in your browser. These are the simple rules it runs by. By using the site you agree to them.',
+      'Congix Docs is a free web service for working with PDF files directly in your browser. These are the simple rules it runs by. By using the site you agree to them.',
     sections: [
       {
         title: '1. What the service does',
         text: [
-          'congix-convert converts PDF to Word, compresses, merges, splits and rotates files, converts JPG to PDF and back, and opens its built-in PDF editor. All tools are free; no registration or payment is required.',
+          'Congix Docs converts PDF to Word, compresses, merges, splits and rotates files, converts JPG to PDF and back, and opens its built-in PDF editor. All tools are free; no registration or payment is required.',
           'The site does not promise a guaranteed result: complex layouts, low-quality scans and password-protected files may be processed inaccurately. Keep the original and check the output before using important documents.',
         ],
       },
@@ -187,7 +187,7 @@ export function TermsPage({ lang }: { lang: SeoLang }) {
   return (
     <>
       <section className="page-hero">
-        <span className="eyebrow">congix-convert</span>
+        <span className="eyebrow">Congix Docs</span>
         <h1>{copy.title}</h1>
         <p>{copy.intro}</p>
         <p className="panel-note">{copy.updated}</p>

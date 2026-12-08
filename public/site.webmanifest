@@ -1,0 +1,11 @@
+{
+  "name": "Congix Docs",
+  "short_name": "Congix Docs",
+  "icons": [
+    { "src": "/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/logo-tile.png", "sizes": "256x256", "type": "image/png" }
+  ],
+  "theme_color": "#08080c",
+  "background_color": "#08080c",
+  "display": "standalone"
+}

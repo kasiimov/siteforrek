@@ -3,9 +3,9 @@ import { Link, ROUTES } from '../lib/router'
 
 const SECTIONS_RU = [
   {
-    title: 'Что такое congix-convert',
+    title: 'Что такое Congix Docs',
     text: [
-      'congix-convert — набор инструментов для работы с PDF, который открывается прямо в браузере. Никакой установки, регистрации или загрузки файлов на сервер: документ читается и собирается на вашем устройстве, и результат вы скачиваете у себя.',
+      'Congix Docs — набор инструментов для работы с PDF, который открывается прямо в браузере. Никакой установки, регистрации или загрузки файлов на сервер: документ читается и собирается на вашем устройстве, и результат вы скачиваете у себя.',
       'Проект создан как бесплатная замена «открыл — пере-roчил — загрузил»: вы кладёте файл в окно, выбираете, что сделать, и забираете готовый файл минуту спустя. Никаких очередей, подписок и водяных знаков на результате.',
     ],
   },
@@ -53,9 +53,9 @@ const SECTIONS_RU = [
 
 const SECTIONS_UZ = [
   {
-    title: 'congix-convert nima',
+    title: 'Congix Docs nima',
     text: [
-      'congix-convert — PDF bilan ishlash uchun vositalar to‘plami, yangi brauzerda ochiladi. Hech qanday o‘rnatish, ro‘yxatdan o‘tish yoki fayllarni serverga yuklash yo‘q: hujjat qurilmangizda o‘qiladi va yig‘iladi, natija siz ushlaysiz.',
+      'Congix Docs — PDF bilan ishlash uchun vositalar to‘plami, yangi brauzerda ochiladi. Hech qanday o‘rnatish, ro‘yxatdan o‘tish yoki fayllarni serverga yuklash yo‘q: hujjat qurilmangizda o‘qiladi va yig‘iladi, natija siz ushlaysiz.',
       'Loyiha «ochdim — o‘zkardim — yukladim»ga bepul alohida variant sifatida yaratlangan: faylni oynaga qo‘ydingiz, nima qilishni tanladingiz va yir minutda tayyor faylni ushlaysiz. Hech qanday navbat, obuna va natijada suv belgilari yo‘q.',
     ],
   },
@@ -103,9 +103,9 @@ const SECTIONS_UZ = [
 
 const SECTIONS_EN = [
   {
-    title: 'What congix-convert is',
+    title: 'What Congix Docs is',
     text: [
-      'congix-convert is a set of PDF tools that open directly in your browser. No installation, no sign-up and no upload to a server: the document is read and built on your device, and you download the result on your own machine.',
+      'Congix Docs is a set of PDF tools that open directly in your browser. No installation, no sign-up and no upload to a server: the document is read and built on your device, and you download the result on your own machine.',
       'The project is a free replacement for the “open it — tweak it — upload it” loop: you drop a file into the window, pick what to do, and grab the ready file a minute later. No queues, no subscriptions and no watermarks on the output.',
     ],
   },
@@ -164,9 +164,9 @@ export function AboutPage({ lang }: { lang: 'ru' | 'uz' | 'en' }) {
       <section className="page-hero">
         <span className="eyebrow">О сервисе</span>
         <h1>
-          {lang === 'ru' ? 'О сервисе congix-convert' :
-            lang === 'uz' ? 'congix-convert haqida' :
-            'About congix-convert'}
+          {lang === 'ru' ? 'О сервисе Congix Docs' :
+            lang === 'uz' ? 'Congix Docs haqida' :
+            'About Congix Docs'}
         </h1>
         <p>
           {lang === 'ru'

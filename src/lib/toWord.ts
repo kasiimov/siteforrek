@@ -440,7 +440,7 @@ export async function pdfToDocx(
   }
 
   const doc = new Document({
-    creator: 'congix-convert',
+    creator: 'Congix Docs',
     title: 'Документ, сконвертированный из PDF',
     styles: {
       default: {

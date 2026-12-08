@@ -90,9 +90,9 @@ export default function App() {
 
       <header className="nav">
         <Link className="brand" to={ROUTES.home}>
-          <span className="brand-mark">C</span>
+          <img className="brand-mark" src="/logo-tile.png" alt="" width={32} height={32} />
           <span className="brand-name">
-            congix-convert
+            Congix Docs
           </span>
         </Link>
 
@@ -127,8 +127,8 @@ export default function App() {
       <footer className="footer">
         <div className="footer-main">
           <div className="footer-brand">
-            <span className="brand-mark small">C</span>
-            <span>congix-convert</span>
+            <img className="brand-mark small" src="/logo-tile.png" alt="" width={26} height={26} />
+            <span>Congix Docs</span>
           </div>
           <p className="footer-note">
             PDF в Word, редактор PDF и все картинки из PDF — прямо в браузере. Файлы не покидают
@@ -150,7 +150,7 @@ export default function App() {
         </nav>
 
         <div className="footer-bottom">
-          <p className="footer-copy">© {new Date().getFullYear()} congix-convert</p>
+          <p className="footer-copy">© {new Date().getFullYear()} Congix Docs</p>
           <p className="footer-stack">pdf.js · docx · pdf-lib — всё считается на вашем устройстве</p>
           <p className="footer-copy">
             <Link to="/terms">Условия</Link> · <Link to="/privacy-policy">Конфиденциальность</Link>

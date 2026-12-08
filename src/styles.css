@@ -319,6 +319,16 @@ summary:focus-visible {
   font-size: 0.78rem;
 }
 
+img.brand-mark {
+  background: none;
+  box-shadow: none;
+  object-fit: contain;
+}
+
+img.brand-mark.small {
+  border-radius: 7px;
+}
+
 .accent {
   color: var(--red);
 }
@@ -2385,6 +2395,11 @@ select.field-input option {
   color: #fff;
   font-size: 0.82rem;
   font-weight: 700;
+}
+
+img.ed-brand-mark {
+  background: none;
+  object-fit: contain;
 }
 
 .ed-brand-name {
