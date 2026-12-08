@@ -60,9 +60,23 @@
       src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8083454014078085"
       crossorigin="anonymous"
     ></script>
+    <!-- Yandex Autoplacement 20614780 -->
+    <script src="https://yandex.ru/ads/system/context.js" async></script>
+    <script data-page-id="20614780" src="https://yandex.ru/ads/system/ap-loader.js" async></script>
   </head>
   <body>
     <div id="root"></div>
+    <!-- Yandex.RTB R-A-20614780-12 -->
+    <script>
+      window.yaContextCb = window.yaContextCb || []
+      window.yaContextCb.push(() => {
+        Ya.Context.AdvManager.render({
+          blockId: "R-A-20614780-12",
+          type: "fullscreen",
+          platform: "touch",
+        })
+      })
+    </script>
     <script type="module" src="/src/main.tsx"></script>
   </body>
 </html>
